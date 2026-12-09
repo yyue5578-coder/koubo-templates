@@ -10,10 +10,12 @@
 |---|---|---|---|
 | [白板便签风](whiteboard-koubo/)（`whiteboard-koubo`） | 方格纸、便签、手写字、真实纸笔音效，人物缩进右下圆圈 | 方法论、清单干货、教程、AI 工具分享 | 1.0.3 |
 | [高级感干货风](premium-talk-edit/)（`premium-talk-edit`） | 深色底、米色信息卡、单一强调色，克制、专业、可信；28 种信息卡 | 律师、医生、财税、保险、教育、职场等专业干货 | 0.2.0 |
+| [极简大字风](dazi-edit/)（`dazi-edit`） | 深色微光底、优设标题黑、亮黄立体关键词，整屏大字 + 人物底部大字；7 个核心场景 | 观点输出、知识干货、故事复盘、快节奏口播 | 0.1.0 |
 
 <table><tr>
-<td width="50%"><a href="whiteboard-koubo/"><img src="whiteboard-koubo/assets/previews/combos.jpg" alt="白板便签风"></a><br>白板便签风</td>
-<td width="50%"><a href="premium-talk-edit/"><img src="premium-talk-edit/assets/previews/themes.jpg" alt="高级感干货风"></a><br>高级感干货风</td>
+<td width="33%"><a href="whiteboard-koubo/"><img src="whiteboard-koubo/assets/previews/combos.jpg" alt="白板便签风"></a><br>白板便签风</td>
+<td width="33%"><a href="premium-talk-edit/"><img src="premium-talk-edit/assets/previews/themes.jpg" alt="高级感干货风"></a><br>高级感干货风</td>
+<td width="33%"><a href="dazi-edit/"><img src="dazi-edit/assets/previews/scenes.jpg" alt="极简大字风"></a><br>极简大字风</td>
 </tr></table>
 
 每套模板的详细介绍、示例和已知限制，点进对应文件夹看它的 README。
@@ -27,7 +29,7 @@
 | Python 3 | 脚本只用标准库，不用另装 Python 包 |
 | ffmpeg（**仅 Windows 需要**） | 用来读音频。macOS 不用装，用系统自带的 afconvert；Windows 上装：`winget install Gyan.FFmpeg`，装好后重开终端 |
 
-字体不用装，ChatCut 会按名字自动下载开源字体。
+字体不用另装：白板风、干货风由 ChatCut 联网下载开源字体，极简大字风随包自带优设标题黑。
 
 ## 安装
 
@@ -43,16 +45,18 @@
 
 > 帮我安装这个剪辑 Skill：https://github.com/yyue5578-coder/koubo-templates/tree/main/premium-talk-edit
 
-两套可以都装，互不影响。装完**新开一个对话**再开始剪，AI 助手只在对话开始时加载 Skill 和 ChatCut 的工具。想自己手动装，看各模板文件夹里的说明。
+> 帮我安装这个剪辑 Skill：https://github.com/yyue5578-coder/koubo-templates/tree/main/dazi-edit
+
+几套可以都装，互不影响。装完**新开一个对话**再开始剪，AI 助手只在对话开始时加载 Skill 和 ChatCut 的工具。想自己手动装，看各模板文件夹里的说明。
 
 ## 要花多少钱
 
-- **ChatCut 积分：不花。** 按 [ChatCut 官方积分说明](https://chatcut.io/zh/docs/credits-policy)，上传、剪辑、转写、字幕和导出都不消耗积分；这两套模板都不调用 ChatCut 的付费生成，音效用的是模板自带的录音。
+- **ChatCut 积分：不花。** 按 [ChatCut 官方积分说明](https://chatcut.io/zh/docs/credits-policy)，上传、剪辑、转写、字幕和导出都不消耗积分；这几套模板都不调用 ChatCut 的付费生成，音效用的是模板自带的录音或纯代码合成。
 - **AI 助手的用量：** 用你自己的 AI 助手套餐或 API 额度，剪一条片子要调用几十到上百次工具，具体看模型和助手。
 
 ## 许可
 
-两套模板都采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)（署名—非商业性使用），各自文件夹里有完整的 LICENSE：
+这几套模板都采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)（署名—非商业性使用），各自文件夹里有完整的 LICENSE：
 
 - **可以**免费使用、修改、分享，分享时注明作者「吃token的皮卡秋」。
 - **用它们剪出来的视频随便商用**：接广告、带货、拿平台收益、给客户剪片都行。

@@ -1,0 +1,4 @@
+interface:
+  display_name: "口播剪辑 · 极简大字风"
+  short_description: "在 ChatCut 里把口播剪成极简大字风短视频：粗剪紧气口、优设标题黑整屏大字和底部大字、合成音效、字幕、导出实测"
+  default_prompt: "用 $dazi-edit 把桌面上的口播.mov 剪成极简大字风的 9:16 竖屏短视频。"
